@@ -14,7 +14,7 @@ Windows:
 
 
 
-Mac:
+Mac (Untested):
 
 ## Setup
 1. install Python from "https://www.python.org/downloads"
